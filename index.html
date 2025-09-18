@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>리멤버 커넥트 콘텐츠 아이데이션</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Pretendard:wght@400;600;700&display=swap');
+
+        :root {
+            --primary-color: #2D3748;
+            --secondary-color: #718096;
+            --accent-color: #4A90E2;
+            --bg-color: #F7FAFC;
+            --card-bg: #FFFFFF;
+            --border-color: #E2E8F0;
+        }
+
+        body {
+            font-family: 'Pretendard', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--primary-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background-color: var(--card-bg);
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            font-size: 1.1em;
+            color: var(--secondary-color);
+            margin-bottom: 0;
+        }
+
+        .flow-container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .flow-card {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            padding: 25px;
+            border: 1px solid var(--border-color);
+            position: relative;
+        }
+
+        .flow-card h2 {
+            font-size: 1.5em;
+            font-weight: 700;
+            color: var(--accent-color);
+            margin-top: 0;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .flow-card h2 .icon {
+            font-size: 1.5em;
+            margin-right: 10px;
+        }
+
+        .flow-card .content {
+            font-size: 1em;
+            color: var(--secondary-color);
+            line-height: 1.8;
+        }
+
+        .flow-card .content ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        .flow-card .content ul li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 5px;
+        }
+
+        .flow-card .content ul li::before {
+            content: '👉';
+            position: absolute;
+            left: 0;
+        }
+
+        .main-strategy-header {
+            margin-top: 40px;
+            margin-bottom: 20px;
+            text-align: center;
+            font-size: 1.8em;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .strategy-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .strategy-card {
+            background-color: #F0F4F8;
+            padding: 25px;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .strategy-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .strategy-card h3 {
+            font-size: 1.4em;
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-top: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .strategy-card h3 .toggle-icon {
+            font-size: 1.5em;
+            transition: transform 0.3s ease;
+        }
+        
+        .strategy-card.active .toggle-icon {
+            transform: rotate(180deg);
+        }
+        
+        .strategy-content {
+            display: none;
+            padding-top: 15px;
+            color: var(--secondary-color);
+            line-height: 1.6;
+        }
+        
+        .strategy-content p {
+            margin-bottom: 5px;
+        }
+
+        .strategy-content ul {
+            padding-left: 20px;
+            margin-top: 0;
+        }
+
+        .strategy-content li {
+            margin-bottom: 5px;
+        }
+
+        .key-point {
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>리멤버 커넥트 콘텐츠 아이데이션</h1>
+            <p class="subtitle">브랜드콘텐츠파트 김혜민</p>
+        </header>
+
+        <div class="flow-container">
+            <div class="flow-card">
+                <h2><span class="icon">🤔</span> 문제 인식: 왜 소통이 부진한가?</h2>
+                <div class="content">
+                    <p><strong>커넥트는 ‘기회를 성공에 연결하여 프로가 되고 싶은 사람들의 그라운드’입니다.</strong> 하지만, 프로필을 등록한 사람들이 서로 소통이 부진합니다.</p>
+                    <ul>
+                        <li>연결될 만한 계기·소재가 부족하고, 사용자가 일일이 프로필을 탐색해야 합니다.</li>
+                        <li>‘나서지 못하는’ 한국 문화 특성상 먼저 소통을 타진하는 데 부담을 느낍니다. (링크드인이 한국·일본에서 잘 안 되었던 결정적인 이유)</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="flow-card">
+                <h2><span class="icon">💡</span> 해결책: 프롤로그 콘텐츠 활용</h2>
+                <div class="content">
+                    <p>‘이 시대 프로페셔널’이라는 엄격한 기준 하에 엄선된 **프롤로그 인터뷰이들의 성공 인사이트**와 **멘토링 기회**를 제공하여, 커넥트 유저들이 서로 연결될 수 있는 강력한 동기를 부여합니다.</p>
+                    <ul>
+                        <li>방대한 롱폼 아티클을 ‘씹고 뜯고 맛보고 즐길 수 있는’ 진입 장벽 낮은 콘텐츠로 가공합니다.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="flow-card">
+                <h2><span class="icon">🚀</span> 실행 전략: 3가지 큐레이션</h2>
+                <div class="content">
+                    <p>직장인들의 **커리어 생애주기별 성장과 성공**을 돕는 3가지 주제로 큐레이션 콘텐츠를 꾸려 서비스를 활성화합니다.</p>
+                    <ul>
+                        <li><span class="key-point">**성장**을 위한 챌린지</span></li>
+                        <li><span class="key-point">**전문성**을 위한 멘토링</span></li>
+                        <li><span class="key-point">**위기 극복**을 위한 치얼업</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="main-strategy-header">세부 실행 전략</h2>
+        <div class="strategy-container">
+            <div class="strategy-card">
+                <h3>전략 1. 챌린지: 프로의 루틴(가제) <span class="toggle-icon">▼</span></h3>
+                <div class="strategy-content">
+                    <p><span class="key-point">방향:</span> 프로들의 성공을 도운 그들만의 유니크한 루틴을 소개합니다.</p>
+                    <p><span class="key-point">예시:</span> 책, 영화, 드라마, 운동 등, 그 루틴이 그들의 성공에 어떠한 도움과 영감을 줬는지 소개합니다.</p>
+                </div>
+            </div>
+            
+            <div class="strategy-card">
+                <h3>전략 2. 멘토링: 이 주의 커리어 톡(가제) <span class="toggle-icon">▼</span></h3>
+                <div class="strategy-content">
+                    <p><span class="key-point">방향:</span> 리멤버 인물 검색 탭의 산업별 분류를 활용해 트렌드를 소개하고, 프로들의 뾰족한 인사이트·솔루션을 제공합니다. </p>
+                    <p><span class="key-point">기능:</span> 유저들의 추가 의견·질문을 받고, 베스트 의견에는 보상을 주도록 설계합니다.</p>
+                    <p><span class="key-point">예시:</span> 금융, 전자/전기 등 8가지 분야를 매주 하나씩 발행합니다.</p>
+                </div>
+            </div>
+            
+            <div class="strategy-card">
+                <h3>전략 3. 치얼업: 프로의 오답노트(가제) <span class="toggle-icon">▼</span></h3>
+                <div class="strategy-content">
+                    <p><span class="key-point">방향:</span> ‘리멤버 커뮤니티’ 데이터 기반으로 직장인들이 겪는 고민(자존감 하락, 이직, 번아웃 등)에 대해 프로들의 솔루션을 제공합니다.</p>
+                    <p><span class="key-point">예시:</span> 프로의 오답노트 ‘회사에서 진짜 자존감을 지키는 법’</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const strategyCards = document.querySelectorAll('.strategy-card');
+            strategyCards.forEach(card => {
+                card.addEventListener('click', () => {
+                    card.classList.toggle('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
